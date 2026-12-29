@@ -381,6 +381,9 @@ h1, h2, h3, p { margin-top: 0; }
   transition: color .18s, background .18s;
 }
 .nav-dropdown a:hover, .nav-dropdown a:focus-visible { color: var(--teal-deep); background: #eef8f8; }
+.nav-dropdown--business { width: 248px; }
+.nav-dropdown-label { display: block; padding: 9px 12px 4px; color: #819195; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+.nav-dropdown-label:not(:first-child) { margin-top: 4px; border-top: 1px solid #e8eeee; }
 .site-nav > .nav-parent { padding: 10px 0; }
 .site-nav > .nav-contact { background: var(--teal-deep); }
 .site-nav > .nav-contact:hover { background: var(--ink); }
@@ -541,11 +544,12 @@ h1, h2, h3, p { margin-top: 0; }
     background: white;
     box-shadow: 0 14px 25px rgba(20,54,71,.1);
   }
-  .site-nav.is-open { display: flex; flex-direction: column; }
+  .site-nav.is-open { display: flex; max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); flex-direction: column; overflow-y: auto; }
   .site-nav > a:not(.nav-contact), .site-nav > .nav-parent { padding: 13px 0; border-bottom: 1px solid #edf1f1; font-size: 12px; }
   .site-nav > .nav-contact { justify-content: center; margin-top: 14px; padding: 13px 16px; }
   .nav-group { width: 100%; }
   .nav-parent { width: 100%; justify-content: space-between; }
+  .nav-group > .nav-parent { padding: 13px 0; border-bottom: 1px solid #edf1f1; font-size: 12px; }
   .nav-dropdown {
     position: static;
     display: grid;
@@ -649,6 +653,7 @@ h1, h2, h3, p { margin-top: 0; }
 .home-business-card h3 { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 500; }
 .home-business-card b { display: inline-block; margin-top: 10px; color: #f4d186; font-size: 18px; font-weight: 400; transition: transform .2s; }
 .home-business-card:hover b { transform: translate(4px,-2px); }
+.business-detail-link { margin: 20px 0 0; text-align: right; }
 .home-news .section-head { margin-bottom: 30px; }
 .home-news-item { grid-template-columns: 90px 70px 1fr 24px; }
 .home-news-date { display: flex; flex-direction: column; color: #748992; font-size: 9px; line-height: 1.4; }
@@ -742,6 +747,7 @@ h1, h2, h3, p { margin-top: 0; }
   .home-news-date b { font-size: 17px; }
   .home-news-category { padding: 3px 5px; font-size: 7px; }
   .home-news-title { font-size: 9px; }
+  .business-detail-link { text-align: left; }
   .home-contact-inner { flex-wrap: wrap; }
   .home-contact-mark { width: 52px; height: 52px; font-size: 24px; }
   .initiative-grid, .philosophy-value-grid, .vision-orbit-grid { grid-template-columns: 1fr; }
