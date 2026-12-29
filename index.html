@@ -16,7 +16,7 @@
       <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
         <div class="nav-group">
-          <a class="nav-parent" href="./company.html">会社概要 <span aria-hidden="true">⌄</span></a>
+          <a class="nav-parent" href="./company.html">会社概要 <span class="nav-chevron" aria-hidden="true"></span></a>
           <div class="nav-dropdown">
             <a href="./company.html#profile">会社概要</a>
             <a href="./philosophy.html#mission">理念・ミッション</a>
@@ -26,7 +26,7 @@
           </div>
         </div>
         <div class="nav-group">
-          <a class="nav-parent" href="./business.html">事業紹介 <span aria-hidden="true">⌄</span></a>
+          <a class="nav-parent" href="./business.html">事業紹介 <span class="nav-chevron" aria-hidden="true"></span></a>
           <div class="nav-dropdown nav-dropdown--business">
             <span class="nav-dropdown-label">個人向けサービス</span>
             <a href="./properties.html">不動産仲介</a>
@@ -37,7 +37,7 @@
           </div>
         </div>
         <a href="https://lifelinkage.co.jp/cp/recruit/">採用</a>
-        <a class="nav-contact" href="https://lifelinkage.co.jp/cp/contact/">お問い合わせ <span class="arrow">↗</span></a>
+        <a class="nav-contact" href="https://lifelinkage.co.jp/cp/contact/">お問い合わせ <span class="arrow-icon arrow-icon--external" aria-hidden="true"></span></a>
       </nav>
     </div>
   </header>
@@ -49,8 +49,8 @@
           <h1>暮らしと未来を、<br><em>つなぐ。</em></h1>
           <p>住まいとお金の専門性をつなぎ、<br>一人ひとりの人生に、安心のリンクを。</p>
           <div class="brand-hero-actions">
-            <a class="button" href="./company.html">会社概要 <span class="arrow">↗</span></a>
-            <a class="inline-link" href="./properties.html">事業・サービス <span>→</span></a>
+            <a class="button" href="./company.html">会社概要 <span class="arrow-icon arrow-icon--external" aria-hidden="true"></span></a>
+            <a class="inline-link" href="./properties.html">事業・サービス <span class="arrow-icon arrow-icon--inline" aria-hidden="true"></span></a>
           </div>
         </div>
         <div class="hero-gallery reveal" data-carousel role="region" aria-roledescription="carousel" aria-label="LifeLinkageのイメージ">
@@ -67,13 +67,13 @@
             <figcaption><span>ONE LIFE, ONE FP.</span><strong>住まいから、人生の安心へ。</strong></figcaption>
           </figure>
           <div class="hero-gallery-controls" aria-label="メインビジュアルの操作">
-            <button type="button" class="gallery-arrow" data-slide-previous aria-label="前のビジュアル">←</button>
+            <button type="button" class="gallery-arrow gallery-arrow--previous" data-slide-previous aria-label="前のビジュアル"></button>
             <div class="gallery-dots" aria-label="ビジュアルを選択">
               <button type="button" data-slide-to="0" aria-label="ビジュアル1を表示" aria-current="true"></button>
               <button type="button" data-slide-to="1" aria-label="ビジュアル2を表示" aria-current="false"></button>
               <button type="button" data-slide-to="2" aria-label="ビジュアル3を表示" aria-current="false"></button>
             </div>
-            <button type="button" class="gallery-arrow" data-slide-next aria-label="次のビジュアル">→</button>
+            <button type="button" class="gallery-arrow" data-slide-next aria-label="次のビジュアル"></button>
             <button type="button" class="gallery-pause" data-slide-pause aria-label="スライドを一時停止">Ⅱ</button>
           </div>
         </div>
@@ -106,7 +106,7 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div><p class="section-kicker">What Connects Us</p><h2 class="section-title">暮らしの安心をつなぐ、3つの視点。</h2></div>
-          <a class="inline-link" href="./philosophy.html">私たちの考え方 <span>→</span></a>
+          <a class="inline-link" href="./philosophy.html">私たちの考え方 <span class="arrow-icon arrow-icon--inline" aria-hidden="true"></span></a>
         </div>
         <div class="connection-map">
           <article class="connection-node connection-node--home reveal">
@@ -115,14 +115,14 @@
             </div>
             <span>01</span><h3>住まい</h3>
           </article>
-          <span class="connection-link" aria-hidden="true">↔</span>
+          <span class="connection-link" aria-hidden="true"></span>
           <article class="connection-node connection-node--plan reveal">
             <div class="connection-icon" aria-hidden="true">
               <img src="./assets/photo-apartment-building.jpg" alt="">
             </div>
             <span>02</span><h3>資金計画</h3>
           </article>
-          <span class="connection-link" aria-hidden="true">↔</span>
+          <span class="connection-link" aria-hidden="true"></span>
           <article class="connection-node connection-node--future reveal">
             <div class="connection-icon" aria-hidden="true">
               <img src="./assets/photo-home-interior.jpg" alt="">
@@ -142,11 +142,11 @@
         <div class="home-business-grid">
           <a class="home-business-card home-business-card--property reveal" href="./properties.html">
             <img src="./assets/photo-house-exterior.jpg" alt="">
-            <div><span>REAL ESTATE</span><h3>不動産仲介</h3><b aria-hidden="true">↗</b></div>
+            <div><span>REAL ESTATE</span><h3>不動産仲介</h3><span class="arrow-icon arrow-icon--external arrow-icon--card" aria-hidden="true"></span></div>
           </a>
           <a class="home-business-card home-business-card--fp reveal" href="./fp.html">
             <img src="./assets/photo-home-interior.jpg" alt="">
-            <div><span>FINANCIAL PLANNING</span><h3>FPサービス</h3><b aria-hidden="true">↗</b></div>
+            <div><span>FINANCIAL PLANNING</span><h3>FPサービス</h3><span class="arrow-icon arrow-icon--external arrow-icon--card" aria-hidden="true"></span></div>
           </a>
         </div>
       </div>
@@ -156,26 +156,26 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div><p class="section-kicker">News &amp; Topics</p><h2 class="section-title">お知らせ</h2></div>
-          <a class="inline-link" href="https://lifelinkage.co.jp/cp/news/">一覧を見る <span>→</span></a>
+          <a class="inline-link" href="https://lifelinkage.co.jp/cp/news/">一覧を見る <span class="arrow-icon arrow-icon--inline" aria-hidden="true"></span></a>
         </div>
         <div class="home-news-list">
           <a class="home-news-item reveal" href="https://lifelinkage.co.jp/cp/news/">
             <span class="home-news-date"><b>09</b><i>2026.10</i></span>
             <span class="home-news-category">NEWS</span>
             <span class="home-news-title">健康経営優良法人（中小規模法人部門）に認定されました</span>
-            <span class="home-news-arrow" aria-hidden="true">↗</span>
+            <span class="home-news-arrow arrow-icon arrow-icon--external arrow-icon--orbit" aria-hidden="true"></span>
           </a>
           <a class="home-news-item reveal" href="https://lifelinkage.co.jp/cp/news/">
             <span class="home-news-date"><b>01</b><i>2025.09</i></span>
             <span class="home-news-category">NEWS</span>
             <span class="home-news-title">事務所を移転しました</span>
-            <span class="home-news-arrow" aria-hidden="true">↗</span>
+            <span class="home-news-arrow arrow-icon arrow-icon--external arrow-icon--orbit" aria-hidden="true"></span>
           </a>
           <a class="home-news-item reveal" href="https://lifelinkage.co.jp/cp/news/">
             <span class="home-news-date"><b>13</b><i>2024.09</i></span>
             <span class="home-news-category">EVENT</span>
             <span class="home-news-title">ライフプランセミナーを実施しました</span>
-            <span class="home-news-arrow" aria-hidden="true">↗</span>
+            <span class="home-news-arrow arrow-icon arrow-icon--external arrow-icon--orbit" aria-hidden="true"></span>
           </a>
         </div>
       </div>
@@ -183,9 +183,9 @@
 
     <section class="home-contact">
       <div class="wrap home-contact-inner">
-        <div class="home-contact-mark" aria-hidden="true">L<span>↗</span></div>
+        <div class="home-contact-mark" aria-hidden="true">L<span class="arrow-icon arrow-icon--external arrow-icon--orbit"></span></div>
         <div><p class="section-kicker">Stay Connected</p><h2>あなたの暮らしに、安心のつながりを。</h2></div>
-        <a class="button" href="https://lifelinkage.co.jp/cp/contact/">お問い合わせ <span class="arrow">↗</span></a>
+        <a class="button" href="https://lifelinkage.co.jp/cp/contact/">お問い合わせ <span class="arrow-icon arrow-icon--external" aria-hidden="true"></span></a>
       </div>
     </section>
   </main>
