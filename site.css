@@ -671,8 +671,9 @@ h1, h2, h3, p { margin-top: 0; }
 .home-news-title { color: var(--ink); font-size: 11px; line-height: 1.7; }
 .home-news-arrow { justify-self: end; color: var(--teal-deep); transition: transform .2s; }
 .home-news-item:hover .home-news-arrow { transform: translate(2px,-2px); }
-.home-contact-mark { display: grid; width: 68px; height: 68px; flex: 0 0 auto; place-items: center; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; color: #f4d186; font-family: var(--serif); font-size: 30px; }
-.home-contact-mark .arrow-icon { margin-left: 2px; }
+.home-contact-mark { display: flex; width: 68px; height: 68px; flex: 0 0 auto; align-items: center; justify-content: center; gap: 2px; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; color: #f4d186; font-family: var(--serif); font-size: 30px; }
+.home-contact-mark .home-contact-letter { line-height: 1; }
+.home-contact-mark .arrow-icon { margin: 0; }
 .home-contact-inner > div:nth-child(2) { flex: 1; }
 .company-hero-copy .eyebrow, .philosophy-hero-copy .eyebrow { margin-bottom: 14px; font-size: 10px; }
 .company-hero-copy h1, .philosophy-hero-copy h1 { line-height: 1.35; }
