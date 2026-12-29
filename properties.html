@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="LifeLinkageの不動産仲介。物件探しから資金計画まで、理想の住まいとその先の暮らしをサポートします。">
+  <title>不動産仲介・物件情報 | LifeLinkage</title>
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./index.html" aria-label="LifeLinkage ホーム"><img src="./LifeLinkage_Logo1.png" alt="LifeLinkage"></a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+        <div class="nav-group">
+          <a class="nav-parent" href="./company.html">会社概要 <span aria-hidden="true">⌄</span></a>
+          <div class="nav-dropdown">
+            <a href="./company.html#profile">会社概要</a>
+            <a href="./philosophy.html#mission">理念・ミッション</a>
+            <a href="./philosophy.html#values">私たちの価値観</a>
+            <a href="./company.html#initiatives">会社の取り組み</a>
+          </div>
+        </div>
+        <a href="./properties.html" aria-current="page">不動産仲介</a>
+        <a href="./fp.html">FPサービス</a>
+        <a href="./index.html#news">News</a>
+        <a class="nav-contact" href="https://lifelinkage.co.jp/cp/contact/">ご相談・お問い合わせ <span class="arrow">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="breadcrumb"><div class="wrap"><a href="./index.html">ホーム</a>　/　不動産仲介・物件情報</div></div>
+    <section class="page-hero">
+      <div class="wrap page-hero-inner reveal">
+        <p class="eyebrow">Real Estate Brokerage</p>
+        <h1 class="display-title">理想の暮らしから、<br><em>住まいを考える。</em></h1>
+        <p class="section-desc">物件探しだけで終わらない。資金計画やこれからの生活も一緒に考え、お客様にとって納得できる住まい選びをお手伝いします。</p>
+        <div class="page-hero-actions">
+          <a class="button" href="#listings">物件情報を見る <span class="arrow">↓</span></a>
+          <a class="button button-light" href="./fp.html">FPサービスについて <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="listings">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Property Listings</p>
+            <h2 class="section-title">物件情報</h2>
+            <p class="section-desc">条件を選んで、掲載物件を絞り込めます。</p>
+          </div>
+        </div>
+        <p class="listing-notice"><strong>掲載イメージ（デザイン確認用）</strong>　下記は画面構成を確認するためのサンプルです。実在・販売中の物件情報ではありません。公開時は正確な物件情報に差し替えてください。</p>
+        <div class="listing-tools" aria-label="物件の絞り込み">
+          <label for="property-category">物件種別
+            <select id="property-category">
+              <option value="all">すべて</option>
+              <option value="condo">マンション</option>
+              <option value="house">戸建て</option>
+              <option value="land">土地</option>
+            </select>
+          </label>
+          <label for="property-area">エリア
+            <select id="property-area">
+              <option value="all">すべて</option>
+              <option value="kanagawa">神奈川県</option>
+              <option value="tokyo">東京都</option>
+            </select>
+          </label>
+          <span class="listing-count" id="listing-count" aria-live="polite">3件</span>
+        </div>
+        <div class="property-grid">
+          <article class="property-card reveal" data-category="condo" data-area="kanagawa">
+            <div class="property-art" role="img" aria-label="マンション外観の掲載イメージ"><img class="property-photo" src="./assets/photo-apartment-building.jpg" alt=""><span class="sample-stamp">SAMPLE</span></div>
+            <div class="property-info">
+              <span class="property-type">中古マンション　/　神奈川県</span>
+              <h3>駅近マンションの掲載イメージ</h3>
+              <div class="property-meta"><span>所在地：神奈川県内（例）</span><span>間取り：2LDK（例）</span><span>価格：掲載時に表示</span></div>
+              <a class="button" href="https://lifelinkage.co.jp/cp/contact/">この物件について相談する <span class="arrow">→</span></a>
+            </div>
+          </article>
+          <article class="property-card reveal" data-category="house" data-area="tokyo">
+            <div class="property-art" role="img" aria-label="戸建て外観の掲載イメージ"><img class="property-photo" src="./assets/photo-house-exterior.jpg" alt=""><span class="sample-stamp">SAMPLE</span></div>
+            <div class="property-info">
+              <span class="property-type">新築戸建て　/　東京都</span>
+              <h3>家族で暮らす戸建ての掲載イメージ</h3>
+              <div class="property-meta"><span>所在地：東京都内（例）</span><span>間取り：3LDK（例）</span><span>価格：掲載時に表示</span></div>
+              <a class="button" href="https://lifelinkage.co.jp/cp/contact/">この物件について相談する <span class="arrow">→</span></a>
+            </div>
+          </article>
+          <article class="property-card reveal" data-category="land" data-area="kanagawa">
+            <div class="property-art" role="img" aria-label="土地の掲載イメージ"><img class="property-photo" src="./assets/photo-land-lot.jpg" alt=""><span class="sample-stamp">SAMPLE</span></div>
+            <div class="property-info">
+              <span class="property-type">土地　/　神奈川県</span>
+              <h3>住まいを建てる土地の掲載イメージ</h3>
+              <div class="property-meta"><span>所在地：神奈川県内（例）</span><span>面積：掲載時に表示</span><span>価格：掲載時に表示</span></div>
+              <a class="button" href="https://lifelinkage.co.jp/cp/contact/">この物件について相談する <span class="arrow">→</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="no-results" id="no-results" hidden>選択した条件に該当する物件はありません。</p>
+      </div>
+    </section>
+    <section class="section tone-section">
+      <div class="wrap intro-panel">
+        <div class="intro-mark reveal"><strong>不動産を<br>“あんしん”に。</strong></div>
+        <div class="intro-text reveal">
+          <p class="section-kicker">Beyond Property Search</p>
+          <h2 class="section-title">家を買う、その先の暮らしまで。</h2>
+          <p>物件の条件だけでなく、住宅ローンや家計、これからのライフプランも含めて住まい選びをサポート。お客様の理想の暮らしと輝く未来につなげます。</p>
+          <a class="inline-link" href="./fp.html">FPサービスを見る <span>→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="contact-band">
+      <div class="wrap contact-band-inner">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>住まいのこと、まずはご相談ください。</h2>
+          <p>希望条件がまだ決まっていなくても、お気軽にお問い合わせください。</p>
+        </div>
+        <a class="button" href="https://lifelinkage.co.jp/cp/contact/">相談する <span class="arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand"><a href="./index.html"><img src="./LifeLinkage_Logo1.png" alt="LifeLinkage"></a><p>LifeLinkage株式会社<br>不動産仲介・ファイナンシャルプランニング</p></div>
+        <nav class="footer-nav" aria-label="フッターメニュー"><a href="./index.html">トップ</a><a href="./company.html">会社概要</a><a href="./philosophy.html">理念・ミッション</a><a href="./properties.html">不動産仲介</a><a href="./fp.html">FPサービス</a><a href="https://lifelinkage.co.jp/cp/contact/">お問い合わせ</a></nav>
+      </div>
+      <div class="copyright"><span>© LifeLinkage Inc. All Rights Reserved.</span><span>※ 本ページはWebサイト刷新に向けたデザイン案です。</span></div>
+    </div>
+  </footer>
+  <script src="./site.js"></script>
+</body>
+</html>
